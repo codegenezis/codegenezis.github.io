@@ -1,7 +1,7 @@
 # Genesis - Lets learn and explore together
 
 ### Copyright
-Copyright (C) 2020-2026 Genesis, https://codegenezis.github.io/
+Copyright (C) 2020-2027 Genesis, https://codegenezis.github.io/
 
 ### Steps to deploy in local
 
